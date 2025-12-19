@@ -1,0 +1,16 @@
+import random
+import string 
+
+attempt = 0
+word = str(input("Enter the word for the monkeys to guess "))
+tries = ""
+while True:
+    for _ in range(5):
+        tries += random.choice(string.ascii_lowercase)
+    if word == tries:
+        print("The monkeys got the word")
+        break
+    else:
+        attempt += 1
+        print(tries,attempt,"#attempts")
+        tries = "" 
